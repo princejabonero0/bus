@@ -89,6 +89,11 @@ public class login extends javax.swing.JFrame {
 
         blogin.setFont(new java.awt.Font("Tahoma", 1, 18)); // NOI18N
         blogin.setText("LOGIN");
+        blogin.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                bloginActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
@@ -135,6 +140,10 @@ public class login extends javax.swing.JFrame {
     private void jpassActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jpassActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jpassActionPerformed
+
+    private void bloginActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bloginActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_bloginActionPerformed
 
     /**
      * @param args the command line arguments
