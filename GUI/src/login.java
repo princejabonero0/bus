@@ -1,4 +1,9 @@
-/*
+
+import admin.dashboard;
+import config.config;
+import javax.swing.JOptionPane;
+
+  /*
  * To change this license header, choose License Headers in Project Properties.
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
@@ -11,7 +16,7 @@
 public class login extends javax.swing.JFrame {
 
     /**
-     * Creates new form login
+     * Creates new form signup
      */
     public login() {
         initComponents();
@@ -26,124 +31,123 @@ public class login extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jPanel3 = new javax.swing.JPanel();
-        jPanel1 = new javax.swing.JPanel();
-        jLabel3 = new javax.swing.JLabel();
+        jtitle = new javax.swing.JPanel();
+        jLabel4 = new javax.swing.JLabel();
         jPanel2 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
-        juname = new javax.swing.JTextField();
-        jpass = new javax.swing.JPasswordField();
-        blogin = new javax.swing.JButton();
+        email = new javax.swing.JTextField();
+        pass = new javax.swing.JPasswordField();
+        login = new javax.swing.JButton();
+        signup = new javax.swing.JButton();
+        jPanel3 = new javax.swing.JPanel();
+        j3 = new javax.swing.JLabel();
+        jsaved = new javax.swing.JLabel();
+        j1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel3.setBackground(new java.awt.Color(220, 20, 60));
+        jtitle.setBackground(new java.awt.Color(153, 0, 0));
+        jtitle.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
-        jPanel3.setLayout(jPanel3Layout);
-        jPanel3Layout.setHorizontalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 350, Short.MAX_VALUE)
-        );
-        jPanel3Layout.setVerticalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 600, Short.MAX_VALUE)
-        );
+        jLabel4.setFont(new java.awt.Font("MV Boli", 1, 48)); // NOI18N
+        jLabel4.setForeground(new java.awt.Color(240, 240, 240));
+        jLabel4.setText("SaveABlood");
+        jtitle.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(604, 84, 331, 83));
 
-        getContentPane().add(jPanel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
+        jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(153, 0, 0));
-
-        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/image/3.jpg"))); // NOI18N
-
-        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
-        jPanel1.setLayout(jPanel1Layout);
-        jPanel1Layout.setHorizontalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                .addContainerGap(545, Short.MAX_VALUE)
-                .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(155, 155, 155))
-        );
-        jPanel1Layout.setVerticalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGap(40, 40, 40)
-                .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(60, Short.MAX_VALUE))
-        );
-
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 900, 300));
-
-        jLabel1.setText("Username");
+        jLabel1.setText("Email");
+        jPanel2.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(234, 53, 114, -1));
 
         jLabel2.setText("Password");
+        jPanel2.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(234, 91, 114, -1));
+        jPanel2.add(email, new org.netbeans.lib.awtextra.AbsoluteConstraints(352, 50, 230, -1));
 
-        jpass.addActionListener(new java.awt.event.ActionListener() {
+        pass.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jpassActionPerformed(evt);
+                passActionPerformed(evt);
             }
         });
+        jPanel2.add(pass, new org.netbeans.lib.awtextra.AbsoluteConstraints(352, 88, 230, -1));
 
-        blogin.setFont(new java.awt.Font("Tahoma", 1, 18)); // NOI18N
-        blogin.setText("LOGIN");
-        blogin.addActionListener(new java.awt.event.ActionListener() {
+        login.setBackground(new java.awt.Color(220, 20, 60));
+        login.setFont(new java.awt.Font("Tahoma", 1, 18)); // NOI18N
+        login.setForeground(new java.awt.Color(220, 20, 60));
+        login.setText("LOGIN");
+        login.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                bloginActionPerformed(evt);
+                loginActionPerformed(evt);
             }
         });
+        jPanel2.add(login, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 160, 110, -1));
 
-        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
-        jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addContainerGap(449, Short.MAX_VALUE)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 114, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 114, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addComponent(juname, javax.swing.GroupLayout.DEFAULT_SIZE, 230, Short.MAX_VALUE)
-                            .addComponent(jpass))
-                        .addGap(101, 101, 101))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
-                        .addComponent(blogin)
-                        .addGap(182, 182, 182))))
-        );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGap(50, 50, 50)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel1)
-                    .addComponent(juname, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(18, 18, 18)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel2)
-                    .addComponent(jpass, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(18, 18, 18)
-                .addComponent(blogin)
-                .addContainerGap(131, Short.MAX_VALUE))
-        );
+        signup.setBackground(new java.awt.Color(220, 20, 60));
+        signup.setFont(new java.awt.Font("Tahoma", 1, 18)); // NOI18N
+        signup.setForeground(new java.awt.Color(220, 20, 60));
+        signup.setText("SIGNUP");
+        signup.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                signupActionPerformed(evt);
+            }
+        });
+        jPanel2.add(signup, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 210, 110, -1));
 
-        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 300, 900, 300));
+        jtitle.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(320, 295, 840, 315));
+
+        jPanel3.setBackground(new java.awt.Color(220, 20, 60));
+        jPanel3.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        j3.setFont(new java.awt.Font("Times New Roman", 3, 36)); // NOI18N
+        j3.setForeground(new java.awt.Color(240, 240, 240));
+        j3.setText("Three Lives");
+        jPanel3.add(j3, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 389, 182, 60));
+
+        jsaved.setFont(new java.awt.Font("Times New Roman", 3, 48)); // NOI18N
+        jsaved.setForeground(new java.awt.Color(240, 240, 240));
+        jsaved.setText("Saved!");
+        jPanel3.add(jsaved, new org.netbeans.lib.awtextra.AbsoluteConstraints(98, 455, -1, 60));
+
+        j1.setFont(new java.awt.Font("Times New Roman", 3, 36)); // NOI18N
+        j1.setForeground(new java.awt.Color(240, 240, 240));
+        j1.setText("One Donation,");
+        jPanel3.add(j1, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 323, 233, 60));
+
+        jtitle.add(jPanel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 320, 610));
+
+        getContentPane().add(jtitle, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 1160, 610));
 
         pack();
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jpassActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jpassActionPerformed
+    private void passActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_passActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jpassActionPerformed
+    }//GEN-LAST:event_passActionPerformed
 
-    private void bloginActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bloginActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_bloginActionPerformed
+    private void signupActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_signupActionPerformed
+        signup su = new signup();
+        su.setVisible(true);
+        this.dispose();
+    }//GEN-LAST:event_signupActionPerformed
+
+    private void loginActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_loginActionPerformed
+        config conf = new config();
+        String sql = "SELECT * FROM tbl_acc WHERE email = ? AND pass = ?";
+        String at = conf.authenticate(sql, email.getText(), pass.getText());
+        
+        if(at != null){
+            JOptionPane.showMessageDialog(null, "LOGIN SUCCESSFUL!");
+            
+            dashboard dab = new dashboard();
+            dab.setVisible(true);
+            this.dispose();
+            
+        }else{
+            JOptionPane.showMessageDialog(null, "INVALID CREDENTIALS!");
+        }
+    }//GEN-LAST:event_loginActionPerformed
 
     /**
      * @param args the command line arguments
@@ -171,6 +175,7 @@ public class login extends javax.swing.JFrame {
             java.util.logging.Logger.getLogger(login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
         }
         //</editor-fold>
+        //</editor-fold>
 
         /* Create and display the form */
         java.awt.EventQueue.invokeLater(new Runnable() {
@@ -181,14 +186,18 @@ public class login extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton blogin;
+    private javax.swing.JTextField email;
+    private javax.swing.JLabel j1;
+    private javax.swing.JLabel j3;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel3;
-    private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel jLabel4;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
-    private javax.swing.JPasswordField jpass;
-    private javax.swing.JTextField juname;
+    private javax.swing.JLabel jsaved;
+    private javax.swing.JPanel jtitle;
+    private javax.swing.JButton login;
+    private javax.swing.JPasswordField pass;
+    private javax.swing.JButton signup;
     // End of variables declaration//GEN-END:variables
 }
